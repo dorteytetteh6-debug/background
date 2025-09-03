@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <style>
+            #grad1
+            {
+                height: 100%;
+                background: radial-gradient(circle, pink, skyblue);
+            }
+        </style>
+    </head>
+    <body>
+        <div id="grad1">
+        </div>
+    </body>
+</html>
